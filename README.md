@@ -199,7 +199,7 @@ We built Pirate Context Protocol on the web so you can choose which data and act
 
 [Verify the download](https://pcp.cx/try/SHA256SUMS) · [Installation guide](https://pcp.cx/try#install)
 
-The **PCP Reference Server & Application Host** supports PCP 0.5 Basic, the full [NBL 0.1 standard library](https://pcp.cx/try/nbl.html) and PCP 0.4 compatibility. The [application interface](docs/applications/application-interface.md) lets you add operations with a YAML manifest and a Python handler.
+The **PCP Reference Server & Application Host** supports PCP 0.5 Basic, the complete [NBL 0.1 standard library](https://pcp.cx/try/nbl.html) and PCP 0.4 compatibility. The [application interface](docs/applications/application-interface.md) lets you add operations with a YAML manifest and a Python handler.
 
 The server implements [Liberation Protocol modules LP-01 and LP-02](docs/applications/lp-discovery.md) for discovery and read-only federation between configured nodes. [LP-05](docs/applications/lp-jobs.md) adds local service jobs. Try `python examples/service_worker.py` offline. LP-03, LP-04 and LP-06 through LP-09 remain open.
 
